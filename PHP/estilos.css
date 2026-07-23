@@ -1,0 +1,36 @@
+body{
+    font-family: Arial, sans-serif;
+    background:#eef2f7;
+    text-align:center;
+}
+
+h1{
+    color:#1b4f72;
+}
+
+table{
+    margin:auto;
+    border-collapse:collapse;
+    width:80%;
+    background:white;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+th{
+    background:#1b4f72;
+    color:white;
+    padding:12px;
+}
+
+td{
+    border:1px solid #ccc;
+    padding:10px;
+}
+
+tr:nth-child(even){
+    background:#f4f4f4;
+}
+
+tr:hover{
+    background:#d6eaf8;
+}
