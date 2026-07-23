@@ -1,0 +1,11 @@
+﻿  Celda.cpp
+  CeldaEspecial.cpp
+  Juego.cpp
+C:\Users\Gonzalo\Downloads\Proyecto2_Gonzalo_Maldonado_1232520\Proyecto2_Gonzalo_Maldonado_1232520\Juego.cpp(45,15): warning C4244: 'argumento': conversión de 'time_t' a 'unsigned int'; posible pérdida de datos
+  Jugador.cpp
+  Proyecto2_Gonzalo_Maldonado_1232520.cpp
+  Tablero.cpp
+C:\Users\Gonzalo\Downloads\Proyecto2_Gonzalo_Maldonado_1232520\Proyecto2_Gonzalo_Maldonado_1232520\Tablero.cpp(31,15): warning C4244: 'argumento': conversión de 'time_t' a 'unsigned int'; posible pérdida de datos
+C:\Users\Gonzalo\Downloads\Proyecto2_Gonzalo_Maldonado_1232520\Proyecto2_Gonzalo_Maldonado_1232520\Tablero.cpp(44,23): warning C4244: 'inicializando': conversión de 'double' a 'int'; posible pérdida de datos
+  Generando código...
+  Proyecto2_Gonzalo_Maldonado_1232520.vcxproj -> C:\Users\Gonzalo\Downloads\Proyecto2_Gonzalo_Maldonado_1232520\Proyecto2_Gonzalo_Maldonado_1232520\x64\Debug\Proyecto2_Gonzalo_Maldonado_1232520.exe
