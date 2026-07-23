@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Sistema de Adopción de Mascotas</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+<h1>🐾 Sistema de Adopción de Mascotas</h1>
+
+<div class="formulario">
+
+    <input id="nombre" placeholder="Nombre mascota">
+    <input id="especie" placeholder="Especie">
+    <input id="edad" type="number" placeholder="Edad">
+
+    <button onclick="registrarMascota()">
+        Registrar Mascota
+    </button>
+
+</div>
+
+
+<h2>Mascotas disponibles</h2>
+
+<table>
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Nombre</th>
+            <th>Especie</th>
+            <th>Edad</th>
+            <th>Estado</th>
+            <th>Acción</th>
+        </tr>
+    </thead>
+
+    <tbody id="listaMascotas"></tbody>
+
+</table>
+
+
+<script src="app.js"></script>
+
+</body>
+</html>
